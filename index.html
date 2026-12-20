@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Me guardas un lugar junto a ti?</title>
+<meta name="claude:search" content="Invitación navideña de broma que pregunta si te guardan un lugar junto a ti en la cena de Navidad. Tiene un cielo pastel con nubes y nieve, un meme hecho con emojis y dos botones redondos: Acepto y Para nada. El botón de Para nada huye a una posición aleatoria de la pantalla, así que solo se puede aceptar, y al aceptar sale un boleto con confeti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#2b2140;--soft:#5f5478;--heart:#e8335f;--glass:rgba(255,255,255,.62);--line:rgba(255,255,255,.95)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100svh;background:#dcd0ff}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+radial-gradient(60% 20% at 10% 94%,#fff 0 35%,transparent 72%),
+radial-gradient(48% 18% at 72% 98%,#fff 0 35%,transparent 72%),
+radial-gradient(38% 15% at 96% 72%,rgba(255,255,255,.85) 0 28%,transparent 72%),
+radial-gradient(34% 13% at 26% 38%,rgba(255,255,255,.6) 0 22%,transparent 72%),
+radial-gradient(46% 18% at 86% 16%,rgba(255,255,255,.75) 0 26%,transparent 72%),
+linear-gradient(168deg,#b7c6ff 0%,#d9ceff 34%,#f7cde2 66%,#ffe4d1 100%)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--heart);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+#snow i{position:absolute;top:-24px;color:#fff;font-style:normal;text-shadow:0 0 6px rgba(150,140,255,.7);animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,112vh) rotate(200deg)}}
+</style>
+<div id="snow" aria-hidden="true"></div>
+
+<style>
+main{max-width:1060px;margin:0 auto;min-height:100svh;padding:clamp(22px,5vw,56px) 18px 56px;display:grid;gap:22px 40px;align-items:center;
+grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-areas:"intro meme" "info ans"}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "meme" "ans" "info";gap:20px;align-items:start}}
+.intro{grid-area:intro}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-weight:800;font-size:14px;color:var(--soft);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+h1{font:600 clamp(40px,7.2vw,70px)/1.02 Fredoka,Nunito,sans-serif;margin:16px 0 14px;letter-spacing:-.01em}
+.when{font:600 clamp(21px,3vw,27px)/1.2 Fredoka,sans-serif;margin:0}
+.hour{color:var(--soft);font-weight:800;margin:2px 0 0;font-size:18px}
+.tia{display:inline-block;margin:10px 0 0;font-size:14px;font-weight:800;color:var(--heart);background:var(--glass);border-radius:12px;padding:4px 12px;transform:rotate(-1.5deg)}
+</style>
+<main>
+<section class="intro">
+  <div class="tags"><span class="tag">Cena de Navidad 🎄</span><span class="tag">Para: La ferch 💌</span></div>
+  <h1>¿Me guardas un lugar junto a ti???</h1>
+  <p class="when">jueves, 24 de dic</p>
+  <p class="hour">7:00 pm<sup>*</sup></p>
+  <p class="tia">*Hora de la reunión: si Dios quiere y mis tías llegan puntuales... sería un milagro 🙏😂</p>
+</section>
+
+<style>
+.memeWrap{grid-area:meme;display:grid;justify-items:center}
+.meme{aspect-ratio:1;width:min(100%,380px);margin:0;background:radial-gradient(circle at 50% 46%,#454545,#0c0c0c 72%);border-radius:6px;box-shadow:0 22px 44px rgba(70,40,110,.35);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:14px 12px;position:relative;overflow:hidden;transform:rotate(1.5deg)}
+.cap{font:clamp(24px,6vw,36px)/1.04 Anton,Impact,"Arial Black",sans-serif;color:#fff;text-transform:uppercase;text-align:center;margin:0;-webkit-text-stroke:1.5px #000;paint-order:stroke fill;text-shadow:2px 2px 0 #000;max-width:100%;overflow-wrap:break-word}
+.meme{container-type:inline-size}
+.face{font-size:clamp(70px,18vw,100px);font-size:26cqw;line-height:1;filter:grayscale(1) contrast(1.15) brightness(1.05);animation:bob 2.6s ease-in-out infinite;white-space:nowrap}
+.meme.color .face{filter:none}
+.meme.pop .face{animation:pop .45s ease-out,bob 2.6s ease-in-out .45s infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+@keyframes pop{0%{transform:scale(.5)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+</style>
+<div class="memeWrap">
+  <figure class="meme" id="memeBox" aria-live="polite">
+    <p class="cap" id="mt">Yo esperando</p>
+    <div class="face" id="me" role="img" aria-label="carita suplicando">🥺👉👈</div>
+    <p class="cap" id="mb">que me digas que sí</p>
+  </figure>
+</div>
+
+<style>
+.ans{grid-area:ans;display:flex;flex-direction:column;align-items:center;gap:10px}
+.btns{display:flex;gap:22px;justify-content:center;align-items:center;min-height:130px}
+.bub{width:112px;height:112px;border-radius:50%;border:1px solid #fff;cursor:pointer;
+background:radial-gradient(circle at 34% 28%,#fff,rgba(255,255,255,.8) 55%,rgba(226,220,255,.9));
+box-shadow:0 12px 26px rgba(90,60,140,.25),inset 0 -8px 16px rgba(150,140,220,.28);
+display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px;font-weight:800;font-size:15px;line-height:1.1;text-align:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.bub span{font-size:34px;line-height:1}
+.yes{transform:scale(var(--s,1));transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+.yes:hover{filter:brightness(1.04)}
+.yes:active{transform:scale(calc(var(--s,1)*.94))}
+.no{font-size:14px}
+.no.loose{position:fixed;z-index:20;margin:0;transition:left .3s cubic-bezier(.3,1.4,.5,1),top .3s cubic-bezier(.3,1.4,.5,1)}
+.count{margin:0;font-weight:800;color:var(--soft);font-size:14px;background:var(--glass);border-radius:999px;padding:4px 14px}
+</style>
+<section class="ans" aria-label="Tu respuesta">
+  <div class="btns" id="btns">
+    <button class="bub yes" id="yes" type="button"><span>❤️</span>Acepto</button>
+    <button class="bub no" id="no" type="button"><span>💔</span><b id="noTxt">Para nada</b></button>
+  </div>
+  <p class="count" id="count" hidden></p>
+</section>
+
+<style>
+.info{grid-area:info;background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:8px 18px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(90,60,140,.12)}
+.row{display:flex;align-items:center;gap:14px;padding:10px 0}
+.row+.row{border-top:1px solid rgba(255,255,255,.9)}
+.lbl{font-size:13px;color:var(--soft);font-weight:800}
+.row b{display:block;font-size:16px}
+.av,.ic{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;position:relative;border:2px solid #fff}
+.av{background:linear-gradient(135deg,#ff9ab8,#9b8cff);color:#fff;font:600 21px Fredoka,sans-serif}
+.av::after{content:"👑";position:absolute;right:-7px;bottom:-7px;font-size:16px}
+.ic{background:#fff;font-size:21px}
+</style>
+<section class="info">
+  <div class="row"><div class="av">A</div><div><div class="lbl">Anfitrión</div><b>Adair</b></div></div>
+  <div class="row"><div class="ic">📍</div><div><div class="lbl">Ubicación</div><b>La cena de Navidad, en la silla de al lado</b></div></div>
+  <div class="row"><div class="ic">⏰</div><div><div class="lbl">Puntualidad</div><b>Hora tía: si dicen 8 am, llegan a las 3 pm</b></div></div>
+  <div class="row"><div class="ic">☕</div><div><div class="lbl">Incluye</div><b>Chisme ilimitado y yo te paso el ponche</b></div></div>
+</section>
+</main>
+
+<style>
+.ok{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:20px;background:rgba(255,236,246,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);overflow:auto}
+.ok[hidden]{display:none}
+.ticket{position:relative;z-index:1;width:min(100%,420px);background:#fff;border-radius:26px;padding:26px 22px 22px;text-align:center;box-shadow:0 26px 60px rgba(90,50,130,.3);animation:pop .5s ease-out}
+.big{font-size:72px;line-height:1}
+.ticket h2{font:600 clamp(32px,8vw,42px)/1.05 Fredoka,sans-serif;margin:10px 0 8px}
+.ticket p{margin:0 0 16px;color:var(--soft);font-weight:700}
+.stub{display:grid;gap:0;border:2px dashed #e7c3d6;border-radius:18px;text-align:start;margin-bottom:14px}
+.stub div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px}
+.stub div+div{border-top:2px dashed #f1dbe6}
+.stub small{color:var(--soft);font-weight:800;font-size:13px}
+.stub b{text-align:end}
+.tries{color:var(--heart)!important}
+#back{border:0;border-radius:999px;background:var(--heart);color:#fff;font-weight:800;padding:12px 22px;min-height:44px;cursor:pointer}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+</style>
+<section class="ok" id="ok" hidden aria-live="polite">
+  <div class="ticket">
+    <div class="big">🥳</div>
+    <h2>¡Lugar apartado!</h2>
+    <p>Ya quedó: el 24 de diciembre a las 7:00 pm te sientas junto a Adair. No hay cambios ni devoluciones 😌</p>
+    <div class="stub">
+      <div><small>Evento</small><b>Cena de Navidad 🎄</b></div>
+      <div><small>Cuándo</small><b>Jue 24 dic · 7:00 pm</b></div>
+      <div><small>Asiento</small><b>Junto a Adair 🪑</b></div>
+      <div><small>Tolerancia</small><b>Hora tía (máx. 7 horas)</b></div>
+    </div>
+    <p class="tries" id="tries"></p>
+    <button id="back" type="button">Ver la invitación otra vez</button>
+  </div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const yes=$('yes'),no=$('no'),noTxt=$('noTxt'),mt=$('mt'),mb=$('mb'),me=$('me'),box=$('memeBox'),cnt=$('count'),ok=$('ok');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const memes=[
+  {e:'🥺👉👈',t:'Yo esperando',b:'que me digas que sí'},
+  {e:'😧',t:'¿Cómo que',b:'"para nada"?'},
+  {e:'🙏😔',t:'Señor',b:'dame paciencia'},
+  {e:'🏃‍♂️💨',t:'El botón de no',b:'se espantó'},
+  {e:'🤖',t:'Error 404',b:'"no" no encontrado'},
+  {e:'😿',t:'Me vas a hacer',b:'cenar solito'},
+  {e:'🪑✨',t:'La silla ya',b:'tiene tu nombre'},
+  {e:'🕗➡️🕒',t:'Mis tías: "llego a las 8"',b:'*llegan a las 3 pm*'},
+  {e:'😌☝️',t:'Solo hay',b:'una respuesta'}
+];
+const noLabels=['Para nada','¿Segura?','Piénsalo bien','No me alcanzas 😝','Nop','¿Otra vez?','Ya ríndete','Jajaja no','Error 404'];
+
+let n=0,last=0,done=false;
+
+const sn=$('snow');
+sn.innerHTML=Array.from({length:30},()=>`<i style="left:${(Math.random()*100).toFixed(1)}%;animation-duration:${(8+Math.random()*10).toFixed(1)}s;animation-delay:-${(Math.random()*16).toFixed(1)}s;font-size:${(9+Math.random()*14).toFixed(0)}px;opacity:${(.5+Math.random()*.5).toFixed(2)}">❄</i>`).join('');
+
+function setMeme(m){
+  mt.textContent=m.t;mb.textContent=m.b;me.textContent=m.e;
+  const k=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(m.e)].length:Math.ceil(Array.from(m.e).length/2);
+  me.style.fontSize=k<=1?'50cqw':k===2?'36cqw':'26cqw';
+  box.classList.remove('pop');void box.offsetWidth;box.classList.add('pop');
+}
+
+function place(){
+  const w=no.offsetWidth,h=no.offsetHeight,W=innerWidth,H=innerHeight,m=10;
+  const y=yes.getBoundingClientRect(),cur=no.getBoundingClientRect();
+  let x,t,i=0,bad;
+  do{
+    x=m+Math.random()*Math.max(0,W-w-2*m);
+    t=m+Math.random()*Math.max(0,H-h-2*m);
+    const hitsYes=x<y.right+18&&x+w>y.left-18&&t<y.bottom+18&&t+h>y.top-18;
+    const tooClose=Math.hypot(x-cur.left,t-cur.top)<Math.min(W,H)/4;
+    bad=hitsYes||tooClose;i++;
+  }while(bad&&i<60);
+  no.style.left=x+'px';no.style.top=t+'px';
+}
+
+function flee(e){
+  if(done)return;
+  if(e&&e.cancelable)e.preventDefault();
+  const now=Date.now();if(now-last<350)return;last=now;
+  n++;
+  if(!no.classList.contains('loose')){
+    const r=no.getBoundingClientRect();
+    no.style.left=r.left+'px';no.style.top=r.top+'px';
+    no.classList.add('loose');document.body.appendChild(no);void no.offsetWidth;
+  }
+  place();
+  noTxt.textContent=noLabels[n%noLabels.length];
+  setMeme(n<memes.length?memes[n]:{e:'😂',t:`Llevas ${n} intentos`,b:'ya pícale a acepto'});
+  yes.style.setProperty('--s',Math.min(1+n*.07,1.5).toFixed(2));
+  cnt.hidden=false;cnt.textContent=`Intentos de decir que no: ${n}`;
+}
+
+no.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')flee(e)});
+no.addEventListener('pointerdown',flee);
+no.addEventListener('touchstart',flee,{passive:false});
+no.addEventListener('click',flee);
+addEventListener('resize',()=>{if(no.classList.contains('loose')&&!done)place()});
+
+function burst(){
+  if(still)return;
+  const c=$('fx'),x=c.getContext('2d'),d=devicePixelRatio||1,W=innerWidth,H=innerHeight;
+  c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+  const items=['❤️','💖','❄️','✨','🎄','💕','🥳'];
+  const ps=Array.from({length:90},()=>({x:Math.random()*W,y:-30-Math.random()*H*.7,v:2+Math.random()*3,a:Math.random()*6.28,s:16+Math.random()*18,e:items[Math.random()*items.length|0],w:(Math.random()-.5)*.08}));
+  const t0=performance.now();
+  const step=t=>{
+    x.clearRect(0,0,W,H);
+    for(const p of ps){p.y+=p.v;p.a+=p.w;p.x+=Math.sin(p.a)*1.2;x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)}
+    if(t-t0<5500)requestAnimationFrame(step);else x.clearRect(0,0,W,H);
+  };
+  requestAnimationFrame(step);
+}
+
+yes.addEventListener('click',()=>{
+  done=true;
+  no.style.visibility='hidden';
+  box.classList.add('color');
+  setMeme({e:'🥳🎄',t:'Sabía que',b:'dirías que sí'});
+  yes.innerHTML='<span>💖</span>¡Aceptado!';
+  cnt.hidden=false;
+  cnt.textContent=n?`Intentos de decir que no: ${n} (todos fallidos)`:'Aceptado a la primera 💖';
+  $('tries').textContent=n?`Y solo intentaste decir que no ${n} ${n===1?'vez':'veces'} 😂`:'¡A la primera! Así me gusta 💖';
+  ok.hidden=false;
+  burst();
+  $('back').focus();
+});
+$('back').addEventListener('click',()=>{ok.hidden=true});
+}
+</script>
+</body>
+</html>
